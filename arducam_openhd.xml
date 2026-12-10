@@ -4,8 +4,8 @@
   <default remote="openhd" sync-j="8" />
   
   <project name="openhd_x21b_base" path="." revision="620da35be9690553b92a3e90ebc665bf879f8e69" />
-  <project name="openhd_x21b_kernel" path="kernel-6.1" revision="ec9b7aff433dbec8231861758ec4ebcb5e3e7641" />
-  <project name="openhd_x21b_buildroot" path="buildroot" revision="d2750c1d7d529e3363dc61e7515f8fae1e5a80a9" />
+  <project name="openhd_x21b_kernel" path="kernel-6.1" revision="5e4b90aabfb674471df93e0d69d828bf9b0ddd5e" upstream="refs/heads/dev-release" />
+  <project name="openhd_x21b_buildroot" path="buildroot" revision="1152ca86ca814427864273f604c2c06085986045" upstream="refs/heads/dev-release" />
   <project name="openhd_x21b_u-boot" path="u-boot" revision="6dc3ebe47811b4fdbc997c19665e7517bf3e1646" />
   <project name="openhd_x21b_rtos" path="rtos" revision="82d677c8bd32f82de1dab92b7c6cf4547e9e338e" />
   <project name="openhd_x21b_external" path="external" revision="ec6910cd534d7423567ab8b99ffaed10e0c2cd40" />
